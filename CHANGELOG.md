@@ -7,6 +7,20 @@ y el proyecto sigue las directrices de [Semantic Versioning](https://semver.org/
 
 ---
 
+## [2.2.9] - 2026-12-19
+
+### Añadido
+- **Módulo de Estadísticas Diarias SSL (Modo Piloto)**: Consolidación incremental de múltiples meses a partir de archivos `.xlsx`, `.zip` y `.rar`, con lectura paralela XML de bajo consumo, detección de días sin registro, importación de informes previos, vista previa gráfica nativa y generación de Excel con fórmulas dinámicas, desglose laborable/fin de semana y gráficos sin solapamientos.
+- **Módulo Enciclopedia de Procedimientos (Modo Piloto)**: Importación e indexación local de documentos `.txt`/`.md` con persistencia en `config.json`, buscador por palabras clave con *debounce* y caché en memoria, enlaces cruzados a procedimientos relacionados, historial de recientes, paso a paso guiado interactivo, exportación/importación de paquetes `.json` compartibles, integración con Spotlight y el Intérprete de Comandos, y refinamiento opcional con IA bajo confirmación explícita.
+
+### Optimizado
+- **Reducción drástica de peso y tiempo de compilación**: Exclusión segura de librerías de terceros no utilizadas en el empaquetado y desactivación de compresión UPX innecesaria, reduciendo el binario de ~659 MB a ~506 MB y acelerando el tiempo de compilación en más de un 50%.
+
+### Corregido
+- **Legibilidad de gráficos en informes exportados**: Configuración explícita de márgenes internos (`ManualLayout`), leyendas y títulos no superpuestos (`overlay=False`) y etiquetas de datos limpias en gráficos de líneas y barras.
+
+---
+
 ## [2.2.8] - 2026-10-27
 
 ### Añadido

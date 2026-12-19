@@ -1,7 +1,7 @@
 {
-    "version": "2.2.8",
-    "fecha": "2026-10-27",
+    "version": "2.2.9",
+    "fecha": "2026-12-19",
     "archivo_exe": "heimdall.exe",
-    "url_descarga": "https://github.com/Hungrow/Heimdall/releases/download/2.2.8/heimdall.exe",
-    "novedades": "1. Optimizacion de Memoria RAM en OCR (SCVIP): Liberacion inmediata de los modelos neuronales y reduccion del Working Set tras procesar graficas, devolviendo cientos de MB al sistema operativo.\n2. Splash Screen Dinamico: Integracion nativa en compilacion que refleja automaticamente la version semantica exacta v2.2.8 y descriptores de modulos profesionales y anonimizados.\n3. Informe de Backups TXT Consolidado: Correccion de visibilidad para tareas fallidas y aun no finalizadas del dia junto a las subsanaciones en formato de tarjetas estructuradas.\n4. Soporte Multimonitor Integral: Posicionamiento dinamico de cuadros de aviso, modales y selectores de archivos en la pantalla activa donde se ubica la ventana principal.\n5. OIDSync Automatizado: Diagnostico automatico y generacion fluida al cargar el archivo de log."
+    "url_descarga": "https://github.com/Hungrow/Heimdall/releases/download/2.2.9/heimdall.exe",
+    "novedades": "1. Optimizacion de Empaquetado y Peso: Limpieza de dependencias de terceros no utilizadas en compilacion, reduciendo el ejecutable en mas de 150 MB y acelerando notablemente la generacion y el arranque.\n2. Modulo Estadisticas SSL (Modo Piloto): Consolidado multi-mes desde archivos .xlsx, .rar y .zip con lectura paralela XML, deteccion de dias faltantes, importacion de informes previos, vista previa grafica integrada y exportacion Excel con formulas dinamicas vivas y graficos sin solapamientos.\n3. Modulo Enciclopedia de Procedimientos (Modo Piloto): Indexacion local de documentos .txt/.md, buscador por palabras clave con enlaces y debounce, paso a paso guiado interactivo, enlaces relacionados, historial de recientes, integracion con Spotlight e Interprete de Comandos, exportacion/importacion de paquetes JSON y enriquecimiento opcional con IA."
 }
