@@ -6,6 +6,7 @@
     "output_dir_waf": "",
     "output_dir_backups": "",
     "output_dir_ssl": "",
+    "output_dir_ssl_stats": "",
     "output_dir_syncro": "",
     "output_dir_scvip": "",
     "output_dir_feodotracker": "",
@@ -20,5 +21,6 @@
     "checkpoint_password": "",
     "checkpoint_group": "GRUPO_FIREWALL",
     "checkpoint_pause_lines": 500,
-    "checkpoint_confirm_start": true
+    "checkpoint_confirm_start": true,
+    "procedimientos": []
 }
