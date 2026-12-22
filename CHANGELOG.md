@@ -7,6 +7,17 @@ y el proyecto sigue las directrices de [Semantic Versioning](https://semver.org/
 
 ---
 
+## [2.2.10] - 2026-12-22
+
+### Añadido
+- **Módulo de Consolidación Mensual de Respaldos (Modo Piloto)**: Carga de informes diarios `.xlsx`, carpetas o paquetes `.zip`/`.rar`, importación incremental de reportes mensuales previos, cuadrícula diaria e incidencias editables con reglas ANS, sugerencia automática de relanzamientos y exportación Excel con fórmulas dinámicas y gráficos sin solapamientos.
+- **Soporte `.rar` y `.zip` en Registros SSL**: Admisión directa de paquetes comprimidos (uno o varios CSV internos) manteniendo compatibilidad con `.csv` individuales.
+
+### Mejorado
+- **Jerarquía y Trazabilidad en Respaldos Diarios**: Priorización cronológica cuando dos ejecuciones no exitosas coinciden en la misma política, bloque informativo diferenciado en el resumen `.txt` para ejecuciones desplazadas y marcas de tiempo con segundos (`DD/MM/YYYY HH:MM:SS`).
+
+---
+
 ## [2.2.9] - 2026-12-19
 
 ### Añadido

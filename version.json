@@ -1,7 +1,7 @@
 {
-    "version": "2.2.9",
-    "fecha": "2026-12-19",
+    "version": "2.2.10",
+    "fecha": "2026-12-22",
     "archivo_exe": "heimdall.exe",
-    "url_descarga": "https://github.com/Hungrow/Heimdall/releases/download/2.2.9/heimdall.exe",
-    "novedades": "1. Optimizacion de Empaquetado y Peso: Limpieza de dependencias de terceros no utilizadas en compilacion, reduciendo el ejecutable en mas de 150 MB y acelerando notablemente la generacion y el arranque.\n2. Modulo Estadisticas SSL (Modo Piloto): Consolidado multi-mes desde archivos .xlsx, .rar y .zip con lectura paralela XML, deteccion de dias faltantes, importacion de informes previos, vista previa grafica integrada y exportacion Excel con formulas dinamicas vivas y graficos sin solapamientos.\n3. Modulo Enciclopedia de Procedimientos (Modo Piloto): Indexacion local de documentos .txt/.md, buscador por palabras clave con enlaces y debounce, paso a paso guiado interactivo, enlaces relacionados, historial de recientes, integracion con Spotlight e Interprete de Comandos, exportacion/importacion de paquetes JSON y enriquecimiento opcional con IA."
+    "url_descarga": "https://github.com/Hungrow/Heimdall/releases/download/2.2.10/heimdall.exe",
+    "novedades": "1. Modulo de Consolidacion Mensual de Respaldos (Modo Piloto): Consolidado incremental desde informes Excel diarios, carpetas o paquetes .zip/.rar, importacion de reportes mensuales previos, edicion de dias e incidencias con reglas ANS, sugerencia automatica de relanzamientos y exportacion Excel con formulas dinamicas y graficos sin solapamientos.\n2. Soporte .rar/.zip en Registros SSL: Carga directa de archivos comprimidos (.rar y .zip) ademas de .csv individuales en el modulo de logs SSL.\n3. Mejoras en Reportes Diarios de Respaldo: Priorizacion por fecha mas reciente cuando dos ejecuciones no exitosas coinciden, seccion informativa diferenciada en el resumen .txt para ejecuciones desplazadas y marcas de tiempo con segundos (DD/MM/YYYY HH:MM:SS)."
 }
