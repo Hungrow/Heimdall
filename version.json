@@ -1,7 +1,7 @@
 {
-    "version": "2.2.11",
+    "version": "2.2.12",
     "fecha": "2026-12-22",
     "archivo_exe": "heimdall.exe",
-    "url_descarga": "https://github.com/Hungrow/Heimdall/releases/download/2.2.11/heimdall.exe",
-    "novedades": "1. Correccion en Sugerencia de Relanzamientos (Backup Mensual): Exclusion de subtareas MultiStream y User backup al buscar ejecuciones exitosas posteriores, y comparacion estricta contra la fecha de finalizacion real del trabajo fallido para evitar falsos positivos y errores en el calculo de ANS."
+    "url_descarga": "https://github.com/Hungrow/Heimdall/releases/download/2.2.12/heimdall.exe",
+    "novedades": "1. Persistencia y Arrastre de Incidencias (Backup Mensual): Los fallos no relanzados perduran automaticamente en los dias siguientes hasta su relanzamiento real, sin alterar los contadores diarios de General ni Graficas.\n2. Deteccion Inteligente de Relanzamientos: Prioridad a tareas principales con respaldo MultiStream estrictamente posterior a la finalizacion real del fallo, respetando ediciones manuales e idempotencia al recalcular."
 }

@@ -7,6 +7,16 @@ y el proyecto sigue las directrices de [Semantic Versioning](https://semver.org/
 
 ---
 
+## [2.2.12] - 2026-12-22
+
+### Añadido
+- **Persistencia automática de incidencias no relanzadas (Backup Mensual)**: Propagación idempotente de fallos pendientes en los días posteriores (`NO RELANZADA`) hasta el cierre con la hora real de relanzamiento, sin alterar los contadores de `General` ni `Graficas` y respetando las ediciones manuales.
+
+### Mejorado
+- **Respaldo `MultiStream` estrictamente posterior al fallo**: Prioridad a tareas principales con fallback a ejecuciones `MultiStream` únicamente si ocurren después de la finalización real del trabajo fallido (evitando subtareas de la misma ejecución).
+
+---
+
 ## [2.2.11] - 2026-12-22
 
 ### Corregido
