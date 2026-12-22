@@ -1,7 +1,7 @@
 {
-    "version": "2.2.10",
+    "version": "2.2.11",
     "fecha": "2026-12-22",
     "archivo_exe": "heimdall.exe",
-    "url_descarga": "https://github.com/Hungrow/Heimdall/releases/download/2.2.10/heimdall.exe",
-    "novedades": "1. Modulo de Consolidacion Mensual de Respaldos (Modo Piloto): Consolidado incremental desde informes Excel diarios, carpetas o paquetes .zip/.rar, importacion de reportes mensuales previos, edicion de dias e incidencias con reglas ANS, sugerencia automatica de relanzamientos y exportacion Excel con formulas dinamicas y graficos sin solapamientos.\n2. Soporte .rar/.zip en Registros SSL: Carga directa de archivos comprimidos (.rar y .zip) ademas de .csv individuales en el modulo de logs SSL.\n3. Mejoras en Reportes Diarios de Respaldo: Priorizacion por fecha mas reciente cuando dos ejecuciones no exitosas coinciden, seccion informativa diferenciada en el resumen .txt para ejecuciones desplazadas y marcas de tiempo con segundos (DD/MM/YYYY HH:MM:SS)."
+    "url_descarga": "https://github.com/Hungrow/Heimdall/releases/download/2.2.11/heimdall.exe",
+    "novedades": "1. Correccion en Sugerencia de Relanzamientos (Backup Mensual): Exclusion de subtareas MultiStream y User backup al buscar ejecuciones exitosas posteriores, y comparacion estricta contra la fecha de finalizacion real del trabajo fallido para evitar falsos positivos y errores en el calculo de ANS."
 }

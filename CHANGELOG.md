@@ -7,6 +7,13 @@ y el proyecto sigue las directrices de [Semantic Versioning](https://semver.org/
 
 ---
 
+## [2.2.11] - 2026-12-22
+
+### Corregido
+- **Detección de relanzamientos en Informe Mensual de Respaldos**: Exclusión de subtareas `MultiStream` y `User backup` al recopilar ejecuciones exitosas de referencia y validación estricta contra la hora de finalización real del trabajo fallido (ignorando fechas inválidas), eliminando falsos positivos en la hora de relanzamiento y el cálculo de ANS.
+
+---
+
 ## [2.2.10] - 2026-12-22
 
 ### Añadido
